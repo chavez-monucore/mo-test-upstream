@@ -92,3 +92,5 @@ plain English.
   (25,000, sized to fit the free plan's ~10 ms CPU limit; 100,000 is the Workers
   maximum but measured 20-32 ms per login). Each hash stores its own count; logins
   upgrade weaker hashes and never weaken stronger ones.
+
+<!-- updater test 0.1.1 -->
